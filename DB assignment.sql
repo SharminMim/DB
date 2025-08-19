@@ -81,12 +81,12 @@ select state,
 --If customers have points of more than 2000 and less than 3000, they are gold members. 
 --If customers have points of more than 3000, they are platinum members.
 select customer_id,first_name,last_name,points,
-CASE
+case
 	when points<1000 THEN 'Bronze Member'
 	when points >=1000 and points <2000 then 'Silver Member'
 	when points >=2000 and points <3000 then 'Gold Member'
 	else 'Platinum Member'
-END as membership
+end as membership
 from customers;
 
 
